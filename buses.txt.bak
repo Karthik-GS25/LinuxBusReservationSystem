@@ -1,0 +1,15 @@
+B101|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|06:00|145|250|0|40|Express
+B102|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|09:30|145|600|5|AC
+B103|Bengaluru|Majestic|Mysuru|Suburban Bus Stand|07:00|145|250|0|40|Express
+B104|Mysuru|Suburban Bus Stand|Mangaluru|State Bank|08:00|255|450|0|40|Express
+B105|Bengaluru|Majestic|Hassan|KSRTC Bus Stand|10:00|185|350|0|40|Express
+B106|Mysuru|Suburban Bus Stand|Madikeri|KSRTC Bus Stand|11:00|120|200|0|30|Express
+B107|Bengaluru|Majestic|Hubballi|New Bus Stand|21:00|410|950|5|36|AC Sleeper
+B108|Mysuru|Suburban Bus Stand|Shivamogga|KSRTC Bus Stand|12:30|245|420|0|40|Express
+B109|Bengaluru|Majestic|Mangaluru|State Bank|22:00|350|850|5|36|AC Sleeper
+B110|Mysuru|Suburban Bus Stand|Mandya|KSRTC Bus Stand|14:00|45|80|0|3|Express
+B111|Mysuru|Suburban Bus Stand|Chamarajanagar|KSRTC Bus Stand|07:30|60|100|0|40|Express
+B112|Bengaluru|Majestic|Belagavi|Central Bus Stand|20:30|505|1200|5|36|Volvo
+B113|Mangaluru|State Bank|Udupi|Service Bus Stand|08:30|60|120|0|40|Express
+B114|Mysuru|Suburban Bus Stand|Hassan|KSRTC Bus Stand|15:30|120|220|0|40|Express
+B115|Bengaluru|Majestic|Mysuru|Suburban Bus Stand|18:30|145|650|5|40|Volvo

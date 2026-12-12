@@ -1,0 +1,28 @@
+T1001|B102|Rahul Kumar|25|Male|9000000001|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-10|09:30|145|1|600|5|30.00|630.00|Confirmed|2026-11-29|09:10:00
+T1002|B102|Priya Sharma|23|Female|9000000002|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-10|09:30|145|2|600|5|30.00|630.00|Confirmed|2026-11-29|09:15:00
+T1003|B101|Suresh Rao|34|Male|9000000003|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-10|06:00|145|1|250|0|0.00|250.00|Confirmed|2026-11-29|09:20:00
+T1004|B104|Ananya Shetty|24|Female|9000000004|Mysuru|Suburban Bus Stand|Mangaluru|State Bank|2026-12-10|08:00|255|1|450|0|0.00|450.00|Confirmed|2026-11-29|09:25:00
+T1005|B102|Mahesh Gowda|28|Male|9000000005|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-11|09:30|145|1|600|5|30.00|630.00|Confirmed|2026-11-29|09:30:00
+T1006|B110|Arun Kumar|26|Male|9000000006|Mysuru|Suburban Bus Stand|Mandya|KSRTC Bus Stand|2026-12-10|14:00|45|1|80|0|0.00|80.00|Confirmed|2026-11-29|10:00:00
+T1007|B110|Kavya Rao|22|Female|9000000007|Mysuru|Suburban Bus Stand|Mandya|KSRTC Bus Stand|2026-12-10|14:00|45|2|80|0|0.00|80.00|Confirmed|2026-11-29|10:10:00
+T1008|B110|Roshin Thomas|27|Male|9000000008|Mysuru|Suburban Bus Stand|Mandya|KSRTC Bus Stand|2026-12-10|14:00|45|3|80|0|0.00|80.00|Confirmed|2026-11-29|10:20:00
+T1009|B101|Lakshmi Devi|65|Female|9000000009|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-10|06:00|145|2|250|0|0.00|250.00|Confirmed|2026-11-29|10:30:00
+T1010|B101|Ramesh Rao|68|Male|9000000010|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-10|06:00|145|3|250|0|0.00|250.00|Confirmed|2026-11-29|10:35:00
+T1011|B102|Sneha Patil|21|Female|9000000011|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-10|09:30|145|3|600|5|30.00|630.00|Cancelled|2026-11-29|11:00:00
+T1012|B104|Vijay Shetty|40|Male|9000000012|Mysuru|Suburban Bus Stand|Mangaluru|State Bank|2026-12-10|08:00|255|2|450|0|0.00|450.00|Confirmed|2026-11-29|11:10:00
+T1013|B106|Divya Rao|29|Female|9000000013|Mysuru|Suburban Bus Stand|Madikeri|KSRTC Bus Stand|2026-12-10|11:00|120|1|200|0|0.00|200.00|Confirmed|2026-11-29|11:20:00
+T1014|B107|Nikhil Patil|32|Male|9000000014|Bengaluru|Majestic|Hubballi|New Bus Stand|2026-12-10|21:00|410|1|950|5|47.50|997.50|Confirmed|2026-11-29|11:30:00
+T1015|B107|Meghana Hegde|26|Female|9000000015|Bengaluru|Majestic|Hubballi|New Bus Stand|2026-12-10|21:00|410|2|950|5|47.50|997.50|Confirmed|2026-11-30|08:00:00
+T1016|B108|Shiv Kumar|45|Male|9000000016|Mysuru|Suburban Bus Stand|Shivamogga|KSRTC Bus Stand|2026-12-11|12:30|245|1|420|0|0.00|420.00|Confirmed|2026-11-30|08:10:00
+T1017|B109|Pooja Shetty|30|Female|9000000017|Bengaluru|Majestic|Mangaluru|State Bank|2026-12-11|22:00|350|1|850|5|42.50|892.50|Confirmed|2026-11-30|08:20:00
+T1018|B111|Aditya Kumar|15|Male|9000000018|Mysuru|Suburban Bus Stand|Chamarajanagar|KSRTC Bus Stand|2026-12-11|07:30|60|1|100|0|0.00|100.00|Confirmed|2026-11-30|08:30:00
+T1019|B112|Ganesh Patil|55|Male|9000000019|Bengaluru|Majestic|Belagavi|Central Bus Stand|2026-12-12|20:30|505|1|1200|5|60.00|1260.00|Confirmed|2026-11-30|09:00:00
+T1020|B113|Aishwarya Rai|20|Female|9000000020|Mangaluru|State Bank|Udupi|Service Bus Stand|2026-12-12|08:30|60|1|120|0|0.00|120.00|Confirmed|2026-11-30|09:15:00
+T1021|B114|Kiran Gowda|36|Male|9000000021|Mysuru|Suburban Bus Stand|Hassan|KSRTC Bus Stand|2026-12-12|15:30|120|1|220|0|0.00|220.00|Cancelled|2026-11-30|09:30:00
+T1022|B115|Swathi Rao|31|Female|9000000022|Bengaluru|Majestic|Mysuru|Suburban Bus Stand|2026-12-12|18:30|145|1|650|5|32.50|682.50|Confirmed|2026-11-30|09:40:00
+T1023|B102|Rahul Kumar|25|Male|9000000001|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-12|09:30|145|1|600|5|30.00|630.00|Confirmed|2026-11-30|10:00:00
+T1024|B101|Neha Sharma|16|Female|9000000024|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-10|06:00|145|4|250|0|0.00|250.00|Confirmed|2026-11-30|10:10:00
+T1025|B102|Abhishek Rao|26|Male|9000000026|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-10|09:30|145|3|600|5|30.00|630.00|Cancelled|2026-11-30|22:47:43
+T1026|B102|Harish Gowda|30|Male|9000000027|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-10|09:30|145|3|600|5|30.00|630.00|Confirmed|2026-11-30|23:06:38
+T1027|B101|sirisha|22|Male|4846453648|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-15|06:00|145|1|250|0|0.00|250.00|Confirmed|2026-12-03|09:31:52
+T1028|B101|Amrita|22|Female|4567893456|Mysuru|Suburban Bus Stand|Bengaluru|Majestic|2026-12-25|06:00|145|1|250|0|0.00|250.00|Confirmed|2026-12-05|14:48:25
